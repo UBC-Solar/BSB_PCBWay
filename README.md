@@ -4,3 +4,15 @@
 > * 🌟 [**PCBWay**](https://www.pcbway.com/) kindly supported all these project with manufacturing and design review! Please visit their site if you need PCB manufacturing or assembly services. 
 > * ⭐ There are lots of options for low-cost prototyping and small series production. 
 > * 🌟 Their 24/7 support for payments and for reviewing makes our teams production scale rapdiy!
+
+![DRD back](./media/image1.jpg)
+
+### Author: Christopher Kalitin (BMS)
+
+The Battery Startup Board (BSB) is how we test UBC Solar's V4 battery pack.
+
+In nominal operation of the battery, it is safely within the vehicle and has the driver startup switch and ESTOP switches connected. However, when we are benchtop testing our battery, we do not have the car's startup or ESTOP switches connected.
+
+Our solution is to simulate the startup and ESTOP switches with the Battery Startup Board.
+
+It takes the place of other LV boards in that car that usually connect to the battery and simulates their behaviour. For example, the Distribution Board to Junction Board connection usually carries the driver startup switch signal. When we are using the BSB, it takes the place of the Distribution Board, simulating it's functionality of carrying the driver startup switch signal.
